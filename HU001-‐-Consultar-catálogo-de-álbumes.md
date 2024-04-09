@@ -1,0 +1,7 @@
+| Identificador           | HU001                      | 
+|-------------------------|----------------------------| 
+| Nombre                  | Consultar catálogo de álbumes   | 
+| Descripción             | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesen. | 
+| Criterios de aceptación |  |
+| Mockups                 |  |
+| Autor                   | Jeniffer Corredor  Enciso | 
