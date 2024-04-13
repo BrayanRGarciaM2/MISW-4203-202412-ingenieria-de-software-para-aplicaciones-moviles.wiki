@@ -1,4 +1,4 @@
-## Integrantes del Equipo de Trabajo
+# Integrantes del Equipo de Trabajo
 
 | Nombre | Usuario | Rol |
 | ------ | ------- | --- |
@@ -7,9 +7,35 @@
 | Brayan Ricardo García | br.garciam1 | Desarrollador |
 | Margarita  Forero   | e.foreros | Desarrollador  |
 
-## Reuniones del Equipo de Trabajo
-* [Reunión Semana 1](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/wiki/Reuniones-de-Equipo-de-Trabajo#reuni%C3%B3n-de-equipo-w1)
-* [Reunión Semana 2]()
+# Reuniones del Equipo de Trabajo
+## Reunión de Equipo W1
+
+**Fecha de reunión**: Abril 5 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* [Acta de Reunión W1.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14965461/Acta.de.Reunion.W1.pdf)
+* [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14900158/ContratoEquiposDeTrabajo.pdf)
+
+***
+
+### Reunión de Equipo W2
+
+**Fecha de reunión**: Abril 8 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:** 
+* [Acta de Reunión W2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14965388/Acta.de.Reunion.W2.pdf)
 
 
 
