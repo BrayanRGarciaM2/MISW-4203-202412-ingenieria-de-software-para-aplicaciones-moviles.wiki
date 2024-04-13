@@ -7,5 +7,5 @@
 | | En la página de detalle del álbum, el usuario visitante debe ver información detallada, como: nombre o título del álbum, URL o ruta que apunta a la imagen de la portada del álbum, fecha en la que el álbum fue lanzado o puesto a la venta al público, descripción del contenido y el tema del álbum, género musical al que pertenece el álbum y el sello discográfico responsable del lanzamiento y la distribución del álbum. |
 | | Se debe proporcionar una navegación fluida entre la lista de álbumes en el catálogo y la pantalla de detalles del álbum, con botones para retroceder y avanzar. |
 | | La navegación por el catálogo y la visualización de los detalles del álbum deben ser intuitivas y fáciles de entender para cualquier usuario visitante, sin necesidad de instrucciones adicionales. |
-| Mockups                 | ![album](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/142556951/c22840f9-961c-4bf7-9df8-4467d742d073) |
+| Mockups                 | ![album](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/142556951/eaffa6de-56a2-404a-815e-c1561830f31c) |
 | Autor                   | Jeniffer Corredor  Enciso | 
