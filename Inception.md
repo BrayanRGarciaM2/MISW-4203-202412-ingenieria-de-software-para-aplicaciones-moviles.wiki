@@ -38,6 +38,7 @@
 # Reglas y espacios de trabajo
 El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14900158/ContratoEquiposDeTrabajo.pdf), detalla las reglas establecidas por el equipo, así como la franja horaria de trabajo acordada.
 
+
 # Historias de Usuario
 
 | Código | Nombre | Descripción | Responsable                                         
