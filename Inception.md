@@ -22,9 +22,7 @@
 * [Acta de Reunión W1.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14965461/Acta.de.Reunion.W1.pdf)
 * [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14900158/ContratoEquiposDeTrabajo.pdf)
 
-***
-
-### Reunión de Equipo W2
+## Reunión de Equipo W2
 
 **Fecha de reunión**: Abril 8 de 2024
 
