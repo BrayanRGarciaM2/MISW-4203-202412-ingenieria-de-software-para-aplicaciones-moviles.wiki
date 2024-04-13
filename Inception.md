@@ -35,6 +35,8 @@
 **Documentos:** 
 * [Acta de Reunión W2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14965388/Acta.de.Reunion.W2.pdf)
 
+# Reglas y espacios de trabajo
+El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14900158/ContratoEquiposDeTrabajo.pdf), detalla las reglas establecidas por el equipo, así como la franja horaria de trabajo acordada.
 
 # Historias de Usuario
 
@@ -48,6 +50,8 @@
 | [HU006]()  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | Diego García|
 | [HU007]()  | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado.| Margarita Forero|
 | [HU0010]()  |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.| Margarita Forero|
+
+# Prototipo de UX/UI 
 
 
 
