@@ -41,16 +41,16 @@ El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/M
 
 # Historias de Usuario
 
-| Código | Nombre | Descripción | Responsable                                         
-| ------ | ------ | ----------- | --------- |                                                                  
-|  [HU001](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629836) | Consultar catálogo de álbumes   |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|   Jenifer Corredor |
-| [HU002](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629845)  | Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |  Jenifer Corredor |
-| [HU003](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105047) | Consultar el listado de artistas.  |Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | Brayan García |
-| [HU004](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105428)| Consultar la información detallada de un artista. | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.| Brayan García |
-| [HU005](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698118) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |Diego García|
-| [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | Diego García|
-| [HU007](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700901)  | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado.| Margarita Forero|
-| [HU0010](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700910)  |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.| Margarita Forero|
+| Código | Nombre | Descripción | Responsable | PHU |                                        
+| ------ | ------ | ----------- | --------- | ----- |                                                                  
+|  [HU001](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629836) | Consultar catálogo de álbumes   |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|   Jenifer Corredor | 5 |
+| [HU002](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629845)  | Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |  Jenifer Corredor | 5 |
+| [HU003](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105047) | Consultar el listado de artistas.  |Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | Brayan García | 5 |
+| [HU004](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105428)| Consultar la información detallada de un artista. | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.| Brayan García | 5 |
+| [HU005](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698118) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |Diego García| 5 |
+| [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | Diego García| 5 |
+| [HU007](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700901)  | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado.| Margarita Forero| 13 |
+| [HU0010](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700910)  |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.| Margarita Forero| 8 |
 
 # Prototipo de UX/UI 
 
