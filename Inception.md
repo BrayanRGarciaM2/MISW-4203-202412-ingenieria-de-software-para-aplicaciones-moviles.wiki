@@ -42,7 +42,7 @@ El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/M
 
 [Velocidad del equipo:](https://docs.google.com/spreadsheets/d/1ETL79HABBxvSURfZnZyg1Hit4FX3Z-82/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true) 23
 
-# Historias de Usuario
+# Historias de Usuario - Backlog
 
 | Código | Nombre | Descripción | Responsable | PHU | Sprint de desarrollo |                                       
 | ------ | ------ | ----------- | --------- | ----- | -------------------- |                                                              
