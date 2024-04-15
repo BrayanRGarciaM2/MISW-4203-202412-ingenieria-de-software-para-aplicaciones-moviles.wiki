@@ -56,4 +56,7 @@ El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/M
 
 [Prototipo en figma](https://www.figma.com/file/6iyIMulnfiN1VHhUoHhJ9C/Untitled?type=design&node-id=0%3A1&mode=design&t=QmWSWA2eb7eRfIgU-1)
 
+![imagen](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/136016562/703cd232-b6a3-4c3f-8471-5eac3ea6bfd1)
+
+
 
