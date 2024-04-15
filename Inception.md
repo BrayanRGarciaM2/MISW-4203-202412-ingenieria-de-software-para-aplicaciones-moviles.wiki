@@ -38,6 +38,9 @@
 # Reglas y espacios de trabajo
 El documento [ContratoEquiposDeTrabajo.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/14900158/ContratoEquiposDeTrabajo.pdf), detalla las reglas establecidas por el equipo, así como la franja horaria de trabajo acordada.
 
+# Cálculo de velocidad
+
+[Velocidad del equipo:](https://docs.google.com/spreadsheets/d/1ETL79HABBxvSURfZnZyg1Hit4FX3Z-82/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true) 23
 
 # Historias de Usuario
 
