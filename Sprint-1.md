@@ -25,7 +25,7 @@
 
 
 # Retrospectiva del Sprint Inception
-[Retrospectiva Sprint Inception.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15053414/Retrospectiva.Sprint.Inception.pdf)
+* [Retrospectiva Sprint Inception.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15053414/Retrospectiva.Sprint.Inception.pdf)
 
 # Historias de Usuario Implementadas
 
