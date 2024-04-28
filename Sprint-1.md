@@ -53,9 +53,9 @@
 # Estrategia de Pruebas
 * <documento estrategia>
 ## Reporte resultados de la estrategia de pruebas
-* HU01 - Consultar catálogo de álbumes
-* HU02 - Consultar la información detallada de un álbum
-* HU03 -  Consultar el listado de artistas
+* [Reporte HU01 - Consultar catálogo de álbumes](https://drive.google.com/drive/folders/1bjaQ8e4hbklLfWkhLyHkxeNmVEMIyI4o?usp=sharing)
+* [Reporte HU02 - Consultar la información detallada de un álbum](https://drive.google.com/drive/folders/1moE0TFnny4ceEpPmgEVMygY3_Q62xT1y?usp=sharing)
+* [Reporte HU03 - Consultar el listado de artistas]()
 
 
 
