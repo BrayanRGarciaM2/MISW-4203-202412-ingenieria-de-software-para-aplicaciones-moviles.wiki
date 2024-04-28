@@ -51,7 +51,8 @@
 * [Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141216/Arquitectura.de.la.aplicacion.pdf)
 
 # Estrategia de Pruebas
-* [Estrategia de pruebas](https://docs.google.com/document/d/1rATK4AhpeLQLkOOz74qX8sbEPwy_y3zr/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true)
+* [Estrategia de Pruebas Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15144165/Estrategia.de.Pruebas.Vinilos.App.pdf)
+
 * [Inventario de pruebas](https://docs.google.com/spreadsheets/d/10nHSSkrKoOh3a9D2ZFuNovQjVNTLnWWX/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true)
 
 ## Reporte resultados de la estrategia de pruebas
