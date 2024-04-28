@@ -53,10 +53,11 @@
 # Estrategia de Pruebas
 * [Estrategia de pruebas](https://docs.google.com/document/d/1rATK4AhpeLQLkOOz74qX8sbEPwy_y3zr/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true)
 * [Inventario de pruebas](https://docs.google.com/spreadsheets/d/10nHSSkrKoOh3a9D2ZFuNovQjVNTLnWWX/edit?usp=sharing&ouid=105413195665941934037&rtpof=true&sd=true)
+
 ## Reporte resultados de la estrategia de pruebas
 * [Reporte HU01 - Consultar catálogo de álbumes](https://drive.google.com/drive/folders/1bjaQ8e4hbklLfWkhLyHkxeNmVEMIyI4o?usp=sharing)
 * [Reporte HU02 - Consultar la información detallada de un álbum](https://drive.google.com/drive/folders/1moE0TFnny4ceEpPmgEVMygY3_Q62xT1y?usp=sharing)
-* [Reporte HU03 - Consultar el listado de artistas]()
+* [Reporte HU03 - Consultar el listado de artistas](https://drive.google.com/drive/folders/1AW3_y5eaWN6uLweVxzDMPA411nRqJ1IJ?usp=sharing)
 
 
 
