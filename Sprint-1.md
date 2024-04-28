@@ -43,13 +43,19 @@
 
 | Código | Nombre | Descripción |                                       
 | ------ | ------ | ----------- |                                                           
-|  [HU001](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629836) | Consultar catálogo de álbumes   |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|
+|  [HU001](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629836) | Consultar catálogo de álbumes   | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|
 | [HU002](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629845)  | Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |
+| [HU003](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105047) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. |
 
 # Diseño Arquitectónico Vinilos App
 * [Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141216/Arquitectura.de.la.aplicacion.pdf)
 
 # Estrategia de Pruebas
+* <documento estrategia>
+## Reporte resultados de la estrategia de pruebas
+* HU01 - Consultar catálogo de álbumes
+* HU02 - Consultar la información detallada de un álbum
+* HU03 -  Consultar el listado de artistas
 
 
 
