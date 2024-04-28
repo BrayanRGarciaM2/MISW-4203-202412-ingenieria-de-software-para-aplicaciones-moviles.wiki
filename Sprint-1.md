@@ -23,6 +23,18 @@
 **Documentos:**
 * [Acta de Reunión W3.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15053074/Acta.de.Reunion.W3.pdf)
 
+## Reunión de Equipo W4
+
+**Fecha de reunión**: Abril 22 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* [Acta de Reunión W4.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141211/Acta.de.Reunion.W4.pdf)
 
 # Retrospectiva del Sprint Inception
 * [Retrospectiva Sprint Inception.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15053414/Retrospectiva.Sprint.Inception.pdf)
@@ -35,15 +47,7 @@
 | [HU002](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59629845)  | Consultar la información detallada de un álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |
 
 # Diseño Arquitectónico Vinilos App
-
-### Diagrama de Componentes
-![diagrama_componentes_1](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/142556951/fc8d9a34-707f-43b9-ae7d-59b750b5c055)
-
-### Diagrama de Clases
-![diagramadeclases](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/142556951/1ccb5038-4bd0-4c8c-8f70-01f33bd1af70)
-
-### Diagrama de Paquetes
-![diagrama_paquetes_1](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/assets/142556951/92a94195-dbde-42cf-bbb9-8d6dadbb475a)
+* [Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141216/Arquitectura.de.la.aplicacion.pdf)
 
 # Estrategia de Pruebas
 
