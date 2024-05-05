@@ -1,1 +1,44 @@
 # Sprint 2
+
+# Integrantes del Equipo de Trabajo
+
+| Nombre | Usuario | Rol |
+| ------ | ------- | --- |
+| Juan Diego García   | j.garcia55 | Scrum Master |
+| Jeniffer Corredor   | j.corredore | Product Owner (Representante) |
+| Brayan Ricardo García | br.garciam1 | Desarrollador |
+| Margarita  Forero   | e.foreros | Desarrollador  |
+
+# APK
+[APK](https://drive.google.com/file/d/1s850zGv8Kayp7Wax6s9cuWAeowwmk0Pf/view?usp=sharing)
+
+# Reuniones del Equipo de Trabajo
+## Reunión de Equipo W5
+
+**Fecha de reunión**: Abril 29 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* 
+
+# Retrospectiva del Sprint 1
+
+# Historias de Usuario Implementadas
+
+| Código | Nombre | Descripción |                                       
+| ------ | ------ | ----------- |                                                           
+| [HU004](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105428)| Consultar la información detallada de un artista. | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|
+| [HU005](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698118) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
+| [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
+
+# Diseño Arquitectónico Vinilos App
+* 
+
+# Estrategia de Pruebas
+* 
+* 
