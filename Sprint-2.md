@@ -10,7 +10,6 @@
 | Margarita  Forero   | e.foreros | Desarrollador  |
 
 # APK
-[APK](https://drive.google.com/file/d/1s850zGv8Kayp7Wax6s9cuWAeowwmk0Pf/view?usp=sharing)
 
 # Reuniones del Equipo de Trabajo
 ## Reunión de Equipo W5
@@ -24,6 +23,7 @@
 * Jeniffer Corredor Enciso
 
 **Documentos:**
+
 * 
 
 # Retrospectiva del Sprint 1
@@ -37,8 +37,8 @@
 | [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 
 # Diseño Arquitectónico Vinilos App
-* 
+
 
 # Estrategia de Pruebas
-* 
-* 
+
+ 
