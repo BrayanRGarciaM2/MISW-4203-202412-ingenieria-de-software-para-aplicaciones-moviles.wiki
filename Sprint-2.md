@@ -23,8 +23,8 @@
 * Jeniffer Corredor Enciso
 
 **Documentos:**
+* [Acta de Reunión W5.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15211625/Acta.de.Reunion.W5.pdf)
 
-* 
 
 # Retrospectiva del Sprint 1
 
