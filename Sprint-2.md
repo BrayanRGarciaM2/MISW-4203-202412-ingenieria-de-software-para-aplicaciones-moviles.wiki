@@ -27,6 +27,7 @@
 
 
 # Retrospectiva del Sprint 1
+* [Retrospectiva Sprint 1.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15215041/Retrospectiva.Sprint.1.pdf)
 
 # Historias de Usuario Implementadas
 
