@@ -47,7 +47,6 @@
 | ------ | ------ | ----------- |                                                           
 | [HU004](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59105428)| Consultar la información detallada de un artista. | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.|
 | [HU005](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698118) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
-| [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
 
 # Diseño Arquitectónico Vinilos App
 * [Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141216/Arquitectura.de.la.aplicacion.pdf)
