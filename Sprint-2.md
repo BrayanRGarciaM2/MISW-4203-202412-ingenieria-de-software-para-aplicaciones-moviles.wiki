@@ -25,6 +25,18 @@
 **Documentos:**
 * [Acta de Reunión W5.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15211625/Acta.de.Reunion.W5.pdf)
 
+## Reunión de Equipo W6
+
+**Fecha de reunión**: Mayo 06 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* [Acta de Reunión W6.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15281543/Acta.de.Reunion.W6.pdf)
 
 # Retrospectiva del Sprint 1
 * [Retrospectiva Sprint 1.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15215041/Retrospectiva.Sprint.1.pdf)
