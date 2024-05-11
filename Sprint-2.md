@@ -54,4 +54,4 @@
 
 # Estrategia de Pruebas 
 * [Estrategia de Pruebas Vinilos App.docx.pdf]()
-* [Inventario de Pruebas] (https://docs.google.com/spreadsheets/d/1BAaVoBquQFEWLRKir7SWNyBi1fztw17A/edit?usp=sharing&ouid=107583450245142203755&rtpof=true&sd=true)
+* [Inventario de Pruebas](https://docs.google.com/spreadsheets/d/1BAaVoBquQFEWLRKir7SWNyBi1fztw17A/edit?usp=sharing&ouid=107583450245142203755&rtpof=true&sd=true)
