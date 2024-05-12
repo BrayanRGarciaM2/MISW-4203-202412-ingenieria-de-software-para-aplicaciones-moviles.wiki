@@ -53,7 +53,7 @@
 
 
 # Estrategia de Pruebas 
-* [Estrategia de Pruebas Vinilos App.docx.pdf]()
+* [Estrategia Pruebas Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15285190/Estrategia.Pruebas.Vinilos.App.pdf)
 * [Inventario de Pruebas](https://docs.google.com/spreadsheets/d/1BAaVoBquQFEWLRKir7SWNyBi1fztw17A/edit?usp=sharing&ouid=107583450245142203755&rtpof=true&sd=true)
 
 ## Reporte resultados de la estrategia de pruebas
