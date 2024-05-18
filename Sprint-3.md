@@ -51,3 +51,5 @@
 
 
 ## Reporte resultados de la estrategia de pruebas
+[Pruebas de reconocimiento aleatorio](https://docs.google.com/document/d/1-v6toXpNUwy6XyMVzM57VhlcJ_8SdCcXTeax_H_b7NU/edit?usp=sharing)
+[Pruebas de reconocimiento sistemático]()
