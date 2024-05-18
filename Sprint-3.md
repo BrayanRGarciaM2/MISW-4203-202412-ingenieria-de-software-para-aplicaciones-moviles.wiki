@@ -1,1 +1,53 @@
 # Sprint 3
+
+# Integrantes del Equipo de Trabajo
+
+| Nombre | Usuario | Rol |
+| ------ | ------- | --- |
+| Juan Diego García   | j.garcia55 | Scrum Master |
+| Jeniffer Corredor   | j.corredore | Product Owner (Representante) |
+| Brayan Ricardo García | br.garciam1 | Desarrollador |
+| Margarita  Forero   | e.foreros | Desarrollador  |
+
+# APK
+
+
+# Reuniones del Equipo de Trabajo
+## Reunión de Equipo W7
+
+**Fecha de reunión**: Mayo 13 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* [Acta de Reunión W7.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359090/Acta.de.Reunion.W7.pdf)
+
+
+## Reunión de Equipo W8
+
+
+# Retrospectiva del Sprint 2
+* [Retrospectiva Sprint 2.pptx.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359087/Retrospectiva.Sprint.2.pptx.pdf)
+
+
+# Historias de Usuario Implementadas
+
+| Código | Nombre | Descripción |                                       
+| ------ | ------ | ----------- |                                                           
+| [HU006](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59698129)  | Consultar la información detallada de coleccionista.  | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
+| [HU007](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700901)  | Crear un álbum  | Como coleccionista quiero agregar un álbum al listado.|
+| [HU0010](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700910)  |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.|
+
+# Diseño Arquitectónico Vinilos App
+* [Retrospectiva Sprint 2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359104/Retrospectiva.Sprint.2.pdf)
+
+
+# Estrategia de Pruebas 
+* [Estrategia Pruebas Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359101/Estrategia.Pruebas.Vinilos.App.pdf)
+
+
+## Reporte resultados de la estrategia de pruebas
