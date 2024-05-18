@@ -31,7 +31,7 @@
 
 
 # Retrospectiva del Sprint 2
-* [Retrospectiva Sprint 2.pptx.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359087/Retrospectiva.Sprint.2.pptx.pdf)
+* [Retrospectiva Sprint 2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359109/Retrospectiva.Sprint.2.pdf)
 
 
 # Historias de Usuario Implementadas
@@ -43,7 +43,7 @@
 | [HU0010](https://github.com/users/BrayanRGarciaM2/projects/1/views/1?pane=issue&itemId=59700910)  |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.|
 
 # Diseño Arquitectónico Vinilos App
-* [Retrospectiva Sprint 2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359104/Retrospectiva.Sprint.2.pdf)
+* [Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15141216/Arquitectura.de.la.aplicacion.pdf)
 
 
 # Estrategia de Pruebas 
