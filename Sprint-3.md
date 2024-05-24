@@ -69,4 +69,4 @@
 *
 
 # Micro-optimizaciones
-* [Micro-optimizaciones.pdf](https://drive.google.com/file/d/1cyoyNl7hSd8ICUgi-ndswBb545chq5UO/view?usp=drive_link)
+* [Micro-optimizaciones.pdf](https://drive.google.com/file/d/1cyoyNl7hSd8ICUgi-ndswBb545chq5UO/view?usp=drive_link.pdf)
