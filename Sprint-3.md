@@ -66,3 +66,6 @@
 
 # Revisión de Accesibilidad
 *
+
+# Micro-optimizaciones
+*
