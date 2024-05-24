@@ -29,6 +29,16 @@
 
 ## Reunión de Equipo W8
 
+**Fecha de reunión**: Mayo 13 de 2024
+
+**Asistentes:**
+* Juan Diego García García
+* Erika Margarita Forero Sossa
+* Brayan Ricardo García Morales
+* Jeniffer Corredor Enciso
+
+**Documentos:**
+* [Acta de Reunión W8.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15425895/Acta.de.Reunion.W8.pdf)
 
 # Retrospectiva del Sprint 2
 * [Retrospectiva Sprint 2.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15359109/Retrospectiva.Sprint.2.pdf)
