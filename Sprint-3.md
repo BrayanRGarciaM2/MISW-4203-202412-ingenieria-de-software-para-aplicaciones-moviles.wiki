@@ -69,4 +69,4 @@
 *
 
 # Micro-optimizaciones
-*[Micro Optimizaciones.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15427372/Micro.Optimizaciones.pdf)
+* [Micro Optimizaciones.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15427372/Micro.Optimizaciones.pdf)
