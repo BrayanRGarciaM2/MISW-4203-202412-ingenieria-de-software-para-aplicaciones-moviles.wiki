@@ -58,6 +58,7 @@
 
 # Estrategia de Pruebas 
 * 
+* [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1BFcUMV3c-8jB1BB0GfoxvCAEw91f0ENK/edit?usp=sharing&ouid=107583450245142203755&rtpof=true&sd=true)
 
 
 ## Reporte resultados de la estrategia de pruebas
