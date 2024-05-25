@@ -66,7 +66,7 @@
 * [Pruebas de reconocimiento sistemático]()
 
 # Revisión de Accesibilidad
-*
+* [Accesibilidad Vinilos App.docx.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15445450/Accesibilidad.Vinilos.App.docx.pdf)
 
 # Micro-optimizaciones
 * [Micro Optimizaciones.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15427372/Micro.Optimizaciones.pdf)
