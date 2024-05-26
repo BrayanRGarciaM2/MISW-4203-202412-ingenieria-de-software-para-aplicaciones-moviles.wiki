@@ -57,7 +57,7 @@
 
 
 # Estrategia de Pruebas 
-* [Estrategia de Pruebas Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15440897/Estrategia.de.Pruebas.Vinilos.App.pdf)
+* 
 * [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1BFcUMV3c-8jB1BB0GfoxvCAEw91f0ENK/edit?usp=sharing&ouid=107583450245142203755&rtpof=true&sd=true)
 
 
@@ -66,7 +66,8 @@
 * [Pruebas de reconocimiento sistemático](https://drive.google.com/drive/folders/1h1DvN6392GUceKjuihUiFoZANz0WjsPN?usp=sharing)
 
 # Revisión de Accesibilidad
-* [Accesibilidad Vinilos. App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15445455/Accesibilidad.Vinilos.App.pdf)
+* [Accesibilidad Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15445488/Accesibilidad.Vinilos.App.pdf)
+
 
 # Micro-optimizaciones
 * [Micro Optimizaciones.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15427372/Micro.Optimizaciones.pdf)
