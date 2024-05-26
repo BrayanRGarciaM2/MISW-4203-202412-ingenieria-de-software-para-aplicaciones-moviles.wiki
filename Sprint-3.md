@@ -63,12 +63,10 @@
 
 ## Reporte resultados de la estrategia de pruebas
 * [Pruebas de reconocimiento aleatorio](https://docs.google.com/document/d/1-v6toXpNUwy6XyMVzM57VhlcJ_8SdCcXTeax_H_b7NU/edit?usp=sharing)
-* [Pruebas de reconocimiento sistemático]()
+* [Pruebas de reconocimiento sistemático](https://drive.google.com/drive/folders/1h1DvN6392GUceKjuihUiFoZANz0WjsPN?usp=sharing)
 
 # Revisión de Accesibilidad
 * [Accesibilidad Vinilos. App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15445455/Accesibilidad.Vinilos.App.pdf)
-
-
 
 # Micro-optimizaciones
 * [Micro Optimizaciones.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15427372/Micro.Optimizaciones.pdf)
