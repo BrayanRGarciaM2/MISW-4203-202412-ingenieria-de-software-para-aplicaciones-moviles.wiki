@@ -10,7 +10,7 @@
 | Margarita  Forero   | e.foreros | Desarrollador  |
 
 # APK
-[APK](https://drive.google.com/file/d/1IG7Xr_Zd7B0d0_N8Jw19x2rlnzA40Xo0/view?usp=sharing)
+[APK]()
 
 # Reuniones del Equipo de Trabajo
 ## Reunión de Equipo W7
