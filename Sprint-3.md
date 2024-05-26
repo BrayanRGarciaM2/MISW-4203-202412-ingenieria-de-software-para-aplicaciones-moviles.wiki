@@ -64,7 +64,7 @@
 ## Reporte resultados de la estrategia de pruebas
 * [Pruebas de reconocimiento aleatorio](https://docs.google.com/document/d/1-v6toXpNUwy6XyMVzM57VhlcJ_8SdCcXTeax_H_b7NU/edit?usp=sharing)
 * [Pruebas de reconocimiento sistemático](https://drive.google.com/drive/folders/1h1DvN6392GUceKjuihUiFoZANz0WjsPN?usp=sharing)
-* [Pruebas e2e](https://drive.google.com/drive/folders/1JUr_pQ_Xjvz2nAXdeDD6VvLNiCTLkLhp?usp=sharing)
+* [Pruebas E2E](https://drive.google.com/drive/folders/1JUr_pQ_Xjvz2nAXdeDD6VvLNiCTLkLhp?usp=sharing)
 
 # Revisión de Accesibilidad
 * [Accesibilidad Vinilos App.pdf](https://github.com/BrayanRGarciaM2/MISW-4203-202412-ingenieria-de-software-para-aplicaciones-moviles/files/15445488/Accesibilidad.Vinilos.App.pdf)
